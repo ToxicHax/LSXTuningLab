@@ -1,4 +1,9 @@
 # LSX Tuning Lab
+<p>
+  <img src="main_screenshot.png?v=2" width="500" alt="Main View">
+</p>
+
+## About LSX Tuning Lab
 
 LSX Tuning Lab is a free, independently developed ECU calibration editor featuring a modern, familiar tuning interface.
 
@@ -64,6 +69,10 @@ Additional official operating systems are planned for future releases.
 ## ScorpionOS
 
 ScorpionOS is an independently developed GEN3 LS based custom ECU operating system designed to run on the GM P59 platform and unlock the potential of the hardware without the unnecessary complexity of traditional factory operating systems, inspired by aftermarket ecu's like Holley Terminator, Haltech, MS...etc
+<br>
+
+(`24x` crank / `1x` cam, compatible with both Intel `28F800B` and AMD `AM29F800BB` flash chips).
+<br>
 
 Built around performance, simplicity, and flexibility, ScorpionOS aims to deliver an extensive range of advanced features, including:
 
@@ -82,12 +91,11 @@ Export as a .bin and use your preferred flashing software/tool like PCMHammer to
 You can replace any stock OS and flash ScorpionOS on any P59 and it will work, DBW should work with any TAC module, however the TAC module requires the correct model/year of pedal connected to it.
 Is your P59 missing an IAC driver chip? but you want DBC? You can rewire your EVAP valve on your intake to softly stabilize idle without needing IAC.
 
-<br>
+<br><br>
 (Note: ScorpionOS is actively under development. Access, development updates, and work-in-progress reports are available through Patreon support. Some listed features may be planned, not fully working or experimental.)
 <br>
-## ScorpionOS v0.1 (`990600xx`) Full Feature List
 
-ScorpionOS is a custom Speed-Density operating system built for GM Gen III LS **P59 (1 MB)** PCMs (`24x` crank / `1x` cam, compatible with both Intel `28F800B` and AMD `AM29F800BB` flash chips).
+## ScorpionOS v0.1 (`990600xx`) Full Feature List
 
 <details>
 <summary><strong>Airflow, Fueling &amp; Ignition</strong></summary>
@@ -164,6 +172,31 @@ The latest version of LSX Tuning Lab is available under the **Releases** section
 
 LSX Tuning Lab is completely free for personal and professional use. No tuning credits, subscriptions, or software activation required.
 
+## More Screenshots
+
+<br>
+
+<details>
+  <summary><strong>VIEW ALL SCREENSHOTS</strong></summary>
+<p>
+  <img src="logger_screenshot.png" width="800" alt="Logger">
+</p>
+  <p>
+  <img src="LSXTuningLab_screenshot0.png" width="800" alt="1D Table Example">
+</p>
+    <p>
+  <img src="LSXTuningLab_screenshot1.png" width="800" alt="Presets">
+</p>
+    <p>
+  <img src="LSXTuningLab_screenshot2.png" width="800" alt="Live Logger Overlay">
+</p>
+</p>
+    <p>
+  <img src="popup_dtc_screenshot" width="400" alt="DTC Auto Update">
+</p>
+
+</details>
+<br><br>
 ## License & Disclaimer
 
 LSX Tuning Lab is proprietary, closed-source freeware. This repository is intended for software distribution, documentation, and release tracking.
