@@ -84,12 +84,51 @@ Built around performance, simplicity, and flexibility, ScorpionOS aims to delive
 - 4L60E, 4L80E, Transbrake Bump & Air Shifter Control
 - Fully Configurable Inputs, Outputs & Programmable PWM Control
 - Custom 0–5V Sensor Inputs & Programmable Calibration Curves
-##...and so much more, full detailed feature list below:##
 
-Export as a .bin and use your preferred flashing software/tool like PCMHammer to flash.
+### ...and so much more, full detailed feature list below: ###
+
+<br>
+
+<details>
+<summary><strong>How to flash</strong></summary>
+
+- Step 1. is __always backup__ your original non modified .bin file before doing anything!
+
+
+- Step 2. Export as a .bin and use your preferred flashing software/tool like PcmHammer to flash.
+or LSX Tuning Studio can download and use a 'headless' version of PcmHammer called PcmHammerCMD
+This lets you do all the flashing and read from inside LSX Tuning Studio, and removes that 1 extra step.
+
+- Step 3. With Custom OS always write entire "Full (Clone) Flash" (PcmHammer will check all segments and only write the needed segments)
+
+(First write can take 4-5 minutes in with a 4x supported interface, following writes can take only 20 to 90 seconds)
+
+Note: Writing a .bin can fail, its rare to brick a PCM usually you can just attempt again and it will write on the 2nd or 3rd attempt.
+We are however not responsible if it does brick your PCM, follow the correct usage rules for PcmHammer, good power supply, a proven OBD interface
+like the OBDX Pro (GT or VX).
+
+- Step 4. _Start'er up and do a burnout! (or not, we are not responsible for any burnt rubber and or tire markings.)_
+
+<br>
+
+Note:
+For the alpha and beta versions of LSX Tuning Studio I would recommend manually using PcmHammer to avoid problems during the flash process.
+PcmHammerCMD is still experimental, so use this function at your own risk.
+
+<br>
+
+Our custom upgraded stock OS's have custom patches applied to no longer require 'segment' swaps to enable features.
+
+Example on ScorpionOS:
 4L80, EFAN, Flex Fuel...etc OS type features does not require convoluted segment swaps and headaches, just turn on the feature, flash, and it works.
+
 You can replace any stock OS and flash ScorpionOS on any P59 and it will work, DBW should work with any TAC module, however the TAC module requires the correct model/year of pedal connected to it.
-Is your P59 missing an IAC driver chip? but you want DBC? You can rewire your EVAP valve on your intake to softly stabilize idle without needing IAC.
+Is your P59 missing an IAC driver chip? 
+but you want DBC? 
+You can rewire your EVAP valve on your intake to softly stabilize idle without needing IAC.
+
+</details>
+
 
 <br><br>
 (Note: ScorpionOS is actively under development. Access, development updates, and work-in-progress reports are available through Patreon support. Some listed features may be planned, not fully working or experimental.)
@@ -156,21 +195,24 @@ Is your P59 missing an IAC driver chip? but you want DBC? You can rewire your EV
 
 LSX Tuning Lab supports the following file formats:
 
-**.bin** - Factory and custom ECU binary files for calibration editing.
+**.bin** - Import and Export factory or custom ECU binary files for calibration editing.
 
-**.ctd** - Native custom tuning definition files, including ScorpionOS definitions.
+**.xdf** - Import existing TunerPro definition files, re-organize them and auto-convert them to a compatible .ctd package file.
 
-**.xdf** - Import existing TunerPro definition files, allowing users to expand ECU and operating system compatibility beyond the built-in definitions.
+**.ctd** - Native custom tuning definition package files, un-encrypted, can contain original .bin, modified .bin, all edit history, custom OS functions and patches..etc
 
-XDF import support allows users to leverage existing community-created or independently developed definitions while benefiting from LSX Tuning Lab's organized, familiar calibration interface.
+**.lab** - Log file for the built in logger.
 
-Compatibility and parameter accuracy may vary depending on the imported definition file.
+XDF import support allows users to leverage existing community-created or independently developed definitions while benefiting from LSX Tuning Lab's organized, familiar calibration interface for easier editing.
+
+Compatibility and parameter accuracy may vary depending on the auto imported definition file and will most of the times require manual organization for a better experience.
 
 ## Downloads
 
 The latest version of LSX Tuning Lab is available under the **Releases** section of this repository.
 
-LSX Tuning Lab is completely free for personal and professional use. No tuning credits, subscriptions, or software activation required.
+LSX Tuning Lab is completely free for personal and professional use. 
+No tuning credits, subscriptions, or software activation required.
 
 ## More Screenshots
 
@@ -178,9 +220,6 @@ LSX Tuning Lab is completely free for personal and professional use. No tuning c
 
 <details>
   <summary><strong>VIEW ALL SCREENSHOTS</strong></summary>
-<p>
-  <img src="logger_screenshot.png" width="800" alt="Logger">
-</p>
   <p>
   <img src="LSXTuningLab_screenshot0.png" width="800" alt="1D Table Example">
 </p>
@@ -192,11 +231,15 @@ LSX Tuning Lab is completely free for personal and professional use. No tuning c
 </p>
 </p>
     <p>
-  <img src="popup_dtc_screenshot" width="400" alt="DTC Auto Update">
+  <img src="popup_dtc_screenshot.png" width="400" alt="DTC Auto Update">
 </p>
-
+<p>
+  <img src="logger_screenshot.png" width="800" alt="Logger">
+</p>
+  
 </details>
 <br><br>
+
 ## License & Disclaimer
 
 LSX Tuning Lab is proprietary, closed-source freeware. This repository is intended for software distribution, documentation, and release tracking.
